@@ -190,4 +190,4 @@ Be sure to follow the steps described here: https://docs.aws.amazon.com/eks/late
 
 1. Update the ALB Ingress Controller to the latest helm chart and apply using `--target=module.k8s_infrastructure` (TODO: Might need to create CRDS first?)
 1. Create CRDS, Gateway Classes, etc. using `--target=module.k8s_api_gatway_ingress`
-1. 
+1. Create new AWS Gateway API resources, replacing the catch-all route resource using `--target=module.k8s_microservice_routing`.
